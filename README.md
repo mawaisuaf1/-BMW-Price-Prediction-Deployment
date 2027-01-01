@@ -33,6 +33,12 @@ Models were evaluated using:
 - Root Mean Squared Error (RMSE)
 - R² Score
 
+### Business Insights
+
+- Helps estimate BMW car prices.
+- Supports better pricing decisions.
+- Helps dealerships make informed decisions.
+
 ## Tech Stack
 
 - Python 3.11
