@@ -2,6 +2,37 @@
 
 An end-to-end Machine Learning application for predicting BMW vehicle prices using XGBoost, FastAPI, Streamlit, and Docker.
 
+## Model Development & Training
+
+The BMW price prediction model was developed using Python and Scikit-learn.
+
+### Training Workflow
+
+- Loaded and explored the BMW car dataset.
+- Separated input features and target variable (`price_usd`).
+- Split the dataset into training and testing sets.
+- Handled missing values using SimpleImputer.
+- Applied StandardScaler to numerical features.
+- Applied OneHotEncoder to categorical features.
+- Combined preprocessing and regression models using Scikit-learn Pipelines.
+- Compared multiple regression algorithms using RandomizedSearchCV with 5-fold cross-validation.
+- Selected the best-performing model based on cross-validation RMSE.
+
+### Models Evaluated
+
+- Linear Regression
+- Ridge Regression
+- Random Forest Regressor
+- XGBoost Regressor
+- Support Vector Regression (SVR)
+
+### Model Evaluation
+Models were evaluated using:
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
 ## Tech Stack
 
 - Python 3.11
